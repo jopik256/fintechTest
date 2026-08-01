@@ -1,0 +1,277 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\project\\fintechTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|d:\\project\\fintechtest\\fintechtest\\fintechtest.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|solutionrelative:fintechtest\\fintechtest.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|d:\\project\\fintechtest\\fintechtest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|solutionrelative:fintechtest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|d:\\project\\fintechtest\\fintechtest\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|solutionrelative:fintechtest\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|d:\\project\\fintechtest\\fintechtest\\services\\operationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|solutionrelative:fintechtest\\services\\operationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|d:\\project\\fintechtest\\fintechtest\\services\\iproviderclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|solutionrelative:fintechtest\\services\\iproviderclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|d:\\project\\fintechtest\\fintechtest\\services\\ioperationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|solutionrelative:fintechtest\\services\\ioperationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|d:\\project\\fintechtest\\fintechtest\\models\\entities\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|solutionrelative:fintechtest\\models\\entities\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|d:\\project\\fintechtest\\fintechtest\\models\\entities\\operation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|solutionrelative:fintechtest\\models\\entities\\operation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|d:\\project\\fintechtest\\fintechtest\\services\\paymentbackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|solutionrelative:fintechtest\\services\\paymentbackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|d:\\project\\fintechtest\\fintechtest\\controllers\\submitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|solutionrelative:fintechtest\\controllers\\submitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|d:\\project\\fintechtest\\fintechtest\\controllers\\receiptscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|solutionrelative:fintechtest\\controllers\\receiptscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|d:\\project\\fintechtest\\fintechtest\\controllers\\operationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|solutionrelative:fintechtest\\controllers\\operationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|d:\\project\\fintechtest\\fintechtest\\controllers\\healthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|solutionrelative:fintechtest\\controllers\\healthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|d:\\project\\fintechtest\\fintechtest\\models\\dtos\\receiptrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|solutionrelative:fintechtest\\models\\dtos\\receiptrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|d:\\project\\fintechtest\\fintechtest\\services\\providerclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|solutionrelative:fintechtest\\services\\providerclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|d:\\project\\fintechtest\\fintechtest\\models\\dtos\\createoperationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AD16C55-C723-FFEF-C14F-6F46BBEFA6B3}|fintechTest\\fintechTest.csproj|solutionrelative:fintechtest\\models\\dtos\\createoperationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HealthController.cs",
+              "DocumentMoniker": "D:\\project\\fintechTest\\fintechTest\\Controllers\\HealthController.cs",
+              "RelativeDocumentMoniker": "fintechTest\\Controllers\\HealthController.cs",
+              "ToolTip": "D:\\project\\fintechTest\\fintechTest\\Controllers\\HealthController.cs",
+              "RelativeToolTip": "fintechTest\\Controllers\\HealthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T23:42:34.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\project\\fintechTest\\fintechTest\\Program.cs",
+              "RelativeDocumentMoniker": "fintechTest\\Program.cs",
+              "ToolTip": "D:\\project\\fintechTest\\fintechTest\\Program.cs",
+              "RelativeToolTip": "fintechTest\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T20:58:37.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ReceiptRequest.cs",
+              "DocumentMoniker": "D:\\project\\fintechTest\\fintechTest\\Models\\DTOs\\ReceiptRequest.cs",
+              "RelativeDocumentMoniker": "fintechTest\\Models\\DTOs\\ReceiptRequest.cs",
+              "ToolTip": "D:\\project\\fintechTest\\fintechTest\\Models\\DTOs\\ReceiptRequest.cs",
+              "RelativeToolTip": "fintechTest\\Models\\DTOs\\ReceiptRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T20:56:10.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Event.cs",
+              "DocumentMoniker": "D:\\project\\fintechTest\\fintechTest\\Models\\Entities\\Event.cs",
+              "RelativeDocumentMoniker": "fintechTest\\Models\\Entities\\Event.cs",
+              "ToolTip": "D:\\project\\fintechTest\\fintechTest\\Models\\Entities\\Event.cs",
+              "RelativeToolTip": "fintechTest\\Models\\Entities\\Event.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T23:08:48.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Operation.cs",
+              "DocumentMoniker": "D:\\project\\fintechTest\\fintechTest\\Models\\Entities\\Operation.cs",
+              "RelativeDocumentMoniker": "fintechTest\\Models\\Entities\\Operation.cs",
+              "ToolTip": "D:\\project\\fintechTest\\fintechTest\\Models\\Entities\\Operation.cs",
+              "RelativeToolTip": "fintechTest\\Models\\Entities\\Operation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T23:07:22.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\project\\fintechTest\\fintechTest\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "fintechTest\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\project\\fintechTest\\fintechTest\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "fintechTest\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA2wB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T21:50:58.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OperationsController.cs",
+              "DocumentMoniker": "D:\\project\\fintechTest\\fintechTest\\Controllers\\OperationsController.cs",
+              "RelativeDocumentMoniker": "fintechTest\\Controllers\\OperationsController.cs",
+              "ToolTip": "D:\\project\\fintechTest\\fintechTest\\Controllers\\OperationsController.cs",
+              "RelativeToolTip": "fintechTest\\Controllers\\OperationsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T23:54:24.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReceiptsController.cs",
+              "DocumentMoniker": "D:\\project\\fintechTest\\fintechTest\\Controllers\\ReceiptsController.cs",
+              "RelativeDocumentMoniker": "fintechTest\\Controllers\\ReceiptsController.cs",
+              "ToolTip": "D:\\project\\fintechTest\\fintechTest\\Controllers\\ReceiptsController.cs",
+              "RelativeToolTip": "fintechTest\\Controllers\\ReceiptsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T23:58:33.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SubmitController.cs",
+              "DocumentMoniker": "D:\\project\\fintechTest\\fintechTest\\Controllers\\SubmitController.cs",
+              "RelativeDocumentMoniker": "fintechTest\\Controllers\\SubmitController.cs",
+              "ToolTip": "D:\\project\\fintechTest\\fintechTest\\Controllers\\SubmitController.cs",
+              "RelativeToolTip": "fintechTest\\Controllers\\SubmitController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T23:55:39.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PaymentBackgroundService.cs",
+              "DocumentMoniker": "D:\\project\\fintechTest\\fintechTest\\Services\\PaymentBackgroundService.cs",
+              "RelativeDocumentMoniker": "fintechTest\\Services\\PaymentBackgroundService.cs",
+              "ToolTip": "D:\\project\\fintechTest\\fintechTest\\Services\\PaymentBackgroundService.cs",
+              "RelativeToolTip": "fintechTest\\Services\\PaymentBackgroundService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswB0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T00:05:25.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IOperationService.cs",
+              "DocumentMoniker": "D:\\project\\fintechTest\\fintechTest\\Services\\IOperationService.cs",
+              "RelativeDocumentMoniker": "fintechTest\\Services\\IOperationService.cs",
+              "ToolTip": "D:\\project\\fintechTest\\fintechTest\\Services\\IOperationService.cs",
+              "RelativeToolTip": "fintechTest\\Services\\IOperationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T00:01:46.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IProviderClient.cs",
+              "DocumentMoniker": "D:\\project\\fintechTest\\fintechTest\\Services\\IProviderClient.cs",
+              "RelativeDocumentMoniker": "fintechTest\\Services\\IProviderClient.cs",
+              "ToolTip": "D:\\project\\fintechTest\\fintechTest\\Services\\IProviderClient.cs",
+              "RelativeToolTip": "fintechTest\\Services\\IProviderClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T00:02:24.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "fintechTest.http",
+              "DocumentMoniker": "D:\\project\\fintechTest\\fintechTest\\fintechTest.http",
+              "RelativeDocumentMoniker": "fintechTest\\fintechTest.http",
+              "ToolTip": "D:\\project\\fintechTest\\fintechTest\\fintechTest.http",
+              "RelativeToolTip": "fintechTest\\fintechTest.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-07-30T21:07:21.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OperationService.cs",
+              "DocumentMoniker": "D:\\project\\fintechTest\\fintechTest\\Services\\OperationService.cs",
+              "RelativeDocumentMoniker": "fintechTest\\Services\\OperationService.cs",
+              "ToolTip": "D:\\project\\fintechTest\\fintechTest\\Services\\OperationService.cs",
+              "RelativeToolTip": "fintechTest\\Services\\OperationService.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAiwGoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T00:02:57.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProviderClient.cs",
+              "DocumentMoniker": "D:\\project\\fintechTest\\fintechTest\\Services\\ProviderClient.cs",
+              "RelativeDocumentMoniker": "fintechTest\\Services\\ProviderClient.cs",
+              "ToolTip": "D:\\project\\fintechTest\\fintechTest\\Services\\ProviderClient.cs",
+              "RelativeToolTip": "fintechTest\\Services\\ProviderClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T00:04:45.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateOperationRequest.cs",
+              "DocumentMoniker": "D:\\project\\fintechTest\\fintechTest\\Models\\DTOs\\CreateOperationRequest.cs",
+              "RelativeDocumentMoniker": "fintechTest\\Models\\DTOs\\CreateOperationRequest.cs",
+              "ToolTip": "D:\\project\\fintechTest\\fintechTest\\Models\\DTOs\\CreateOperationRequest.cs",
+              "RelativeToolTip": "fintechTest\\Models\\DTOs\\CreateOperationRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T20:55:30.196Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
